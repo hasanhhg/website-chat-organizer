@@ -122,6 +122,20 @@ privacy links, guide CTA events, withdrawal and previews without sending analyti
   snapshot --site chat-organizer.com`, and the Store property 536839144 through `sitedesk ga4`.
   Weekly active users and uninstalls exist only in the Chrome Web Store developer dashboard.
 
+**Cloudflare**
+- Cloudflare is the registrar and the DNS for chat-organizer.com, nothing more. The site
+  records are DNS only (grey cloud): visitors go straight to GitHub Pages, which also does the
+  HTTPS redirect. So the zone's SSL, TLS, HSTS, cache and bot settings do nothing for this
+  site. Checked 2026-11-30 (no `cf-ray` header, A records are GitHub's own IPs).
+- Before anyone turns the proxy on: set minimum TLS to 1.2, Always Use HTTPS on and SSL to
+  Full (strict) first (on 2026-11-30 they stood at 1.0, off and Full), and check that
+  Cloudflare's AI crawler blocking does not override our `robots.txt`.
+- The saved Cloudflare key can read zone settings and the `claude-organizer` Worker, not DNS
+  records, DNSSEC, rules or bot settings. Read DNS from public lookups; the rest needs the
+  dashboard.
+- Worker health on 2026-11-30: the AI check answered correctly 3 of 3 times and a call without
+  the client token got 403. Its error count alone proves nothing (see the extension's notes).
+
 ## Decisions
 
 - 2026-11-12: Added one honest comparison page (`best-ai-chat-organizer.html`) for the

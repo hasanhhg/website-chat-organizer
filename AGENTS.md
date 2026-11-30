@@ -2,12 +2,12 @@
 
 ## Handover, read this first
 
-Updated: 2026-11-12, Claude
+Updated: 2026-11-30, Claude
 
-- Done: comparison page best-ai-chat-organizer.html is live; the build now keeps the sitemap entry and per-language Store labels.
+- Done: checked every data feed and the Cloudflare setup; all feeds and the Worker work.
 - Busy: nothing.
-- Next: around 2026-12-10 compare its Search Console clicks with the baseline under Lessons in the README.
-- Watch: rival prices and features on the comparison page date from 2026-11-12; recheck them every three months.
+- Next: around 2026-12-10 compare the comparison page's clicks with the baseline in the README.
+- Watch: DNS has no DMARC, no DNSSEC and no IPv6 records; changing them waits on Hasan's word.
 
 The README describes the GitHub Pages site, event names, campaign links and browser verification.
 
