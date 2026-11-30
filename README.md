@@ -114,6 +114,14 @@ privacy links, guide CTA events, withdrawal and previews without sending analyti
 - Facts about rival tools come only from their own Store listing or pricing page, with the
   check date on the page. Recheck them every three months; prices change.
 
+**Measurement**
+- GA4 and Clarity only see visitors who click Accept, so they undercount. In the 28 days to
+  2026-11-29, Google search alone sent 270 clicks while GA4 counted 62 sessions. For totals read
+  Search Console and the Cloudflare worker calls; use GA4 for which buttons people click.
+- All five feeds (GA4, Search Console, Bing, Clarity, Cloudflare) come from `sitedesk portal
+  snapshot --site chat-organizer.com`, and the Store property 536839144 through `sitedesk ga4`.
+  Weekly active users and uninstalls exist only in the Chrome Web Store developer dashboard.
+
 ## Decisions
 
 - 2026-11-12: Added one honest comparison page (`best-ai-chat-organizer.html`) for the
